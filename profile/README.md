@@ -1,6 +1,6 @@
 <p align="center"><img src="lightlib.png" alt="" width="128" height="128"></p>
 
-<h1 align="center">lightlib</h1>
+<h1 align="center">LightLib</h1>
 
 <p align="center"><b>Lightweight and Secure Linux software.</b></p>
 
